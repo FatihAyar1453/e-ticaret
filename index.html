@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <link rel="stylesheet" href="style.css"> 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">  <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="header">
+        <h1 class="logo_marka">markaburaya</h1>
+        <div class="address">
+            <select name="sehir" id="sehir"> 
+                <option value="Şehir Seçiniz">Şehir Seçiniz</option>
+                <option value="İstanbul">İstanbul</option>  <!--burada value içinde yazan gönderilen değer option içinde yazılan kullanıcya gösterilen değer ikisi aynı olmayabilir -->
+                <option value="Kocaeli">Kocaeli</option>
+                <option value="Ankara">Ankara</option>
+                <option value="İzmir">İzmir</option>
+                <option value="Trabzon">Trabzon</option>
+            </select>
+        </div>
+        <div class="search-box">
+            <input type="text" placeholder="bugün canın ne çekiyor?" class="tbox-search">
+            <a class="btn-search"><i class="fa-solid fa-magnifying-glass"></i></a>
+        </div>
+        <div class="profile">
+            <a href="profil"><i class="fa-solid fa-circle-user"></i></a>
+        </div>
+    </div>
+
+  <div class="container"> <!--burada sayfanın orta kısmı oluşturuldu burası aside ve main olmak üzere iki kısıma ayrıldı -->
+    <div class="aside"> <!--burada sol kısımdaki filtreleme kısımları oluşturuldu-->
+       <h1 style="background-color: aqua;">Filtrele ve Sırala </h1>
+       
+  
+
+        <div class="aside-content">
+               <label>
+        <input type="radio" name="yemek_kategori" class="btn-filter" checked> Seçimleri Temizle  <!--burada asıl iş yapacak kısım backend
+        tarafında olacak yoksa diğer butonlardan tek farkı checked özelliği sayesinde otomatik olarak seçilmiş
+        oluyor istenirse kaldırılabilir-->
+      </label><br>
+          <!--alttaki kodlarda sadece birinin seçildiği butonlar yaptık
+hepsine aynı name ismi vererek ortak grup yaptık bu sayede 
+sadece biri seçilebilecek
+label içine alarak sadece kutucuğa değil yazının üsütne basıncada
+seçim yapılabilsin -->
+            <label><input type="radio" name="yemek_kategori" class="btn-filter"> Burger 🍔</label><br>
+            <label><input type="radio" name="yemek_kategori" class="btn-filter"> Pizza 🍕</label><br>
+            <label><input type="radio" name="yemek_kategori" class="btn-filter"> Döner 🥙</label><br>
+            <label><input type="radio" name="yemek_kategori" class="btn-filter"> Kebap 🍢</label><br>
+            <label><input type="radio" name="yemek_kategori" class="btn-filter"> Tatlı 🍰</label><br>
+            <label><input type="radio" name="yemek_kategori" class="btn-filter"> Makarna 🍝</label><br>
+            <label><input type="radio" name="yemek_kategori" class="btn-filter"> Tavuk 🍗</label><br>
+            <label><input type="radio" name="yemek_kategori" class="btn-filter"> Lahmacun 🌯</label><br>
+            <label><input type="radio" name="yemek_kategori" class="btn-filter"> Çiğ Köfte 🧆</label><br>
+            <label><input type="radio" name="yemek_kategori" class="btn-filter"> Kahve ☕</label><br>
+            <label><input type="radio" name="yemek_kategori" class="btn-filter"> Tost 🥪</label><br>
+            <label><input type="radio" name="yemek_kategori" class="btn-filter"> Uzak Doğu 🍜</label><br>
+            <label><input type="radio" name="yemek_kategori" class="btn-filter"> Sandviç 🥙</label><br>
+        </div> 
+      </div>
+         <div class="main">
+          <div class="main-offer">
+                   <button id="btnLeft" class="scroll-btn"><i class="fa-solid fa-chevron-left"></i></button> <!--burada buton oluşturduk button komutu ile sonra sadece bu butona özel
+ kimlik verdik çünkü bu butonu js kodları ile aktif etmek için gerekli daha sonra i etiketi ile ok işareti ekledik font awsome kütüphanesinden
+ aynısı sağ buton içinde yapıldı -->
+        <div class="offer-box" id="kayanliste"><!--burada id vermemizin sebebi js kodu çalıştırmak için gerekli olması-->
+          <img src="pictures/döner.png" alt="kampanya resmi">
+          <img src="pictures/cigköfte.png" alt="kampanya resmi">      
+          <img src="pictures/lahmacun.png" alt="kampanya resmi">
+          <img src="pictures/burger.png" alt="kampanya resmi">
+          <img src="pictures/pizza.png" alt="kampanya resmi">
+          <img src="pictures/chicken.png" alt="kampanya resmi">
+          <img src="pictures/kebap.png" alt="kampanya resmi">
+          <img src="pictures/sweet.png" alt="kampanya resmi">
+          <img src="pictures/toast.png" alt="kampanya resmi">
+          <img src="pictures/coffe.png" alt="kampanya resmi">
+          <img src="pictures/japon.png" alt="kampanya resmi">
+          <img src="pictures/pasta.png" alt="kampanya resmi">
+          <img src="pictures/sandwich.png" alt="kampanya resmi">     
+        </div>
+  <button id="btnRight" class="scroll-btn"><i class="fa-solid fa-chevron-right"></i></button>
+</div>      
+</div>
+
+  </div>
+<script src="script.js"></script><!--js dosyasını html'e bağlama kısmı-->
+</body>
+</html>

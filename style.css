@@ -1,0 +1,125 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&display=swap');/*internetten yazı tipini anlık olarak indirir internet olmazsa çalışmaz*/
+.header
+{
+  z-index: 1000;
+    height: 140px;
+    background-color: aqua;
+display:flex;
+align-items: center;  /* elemanları yatay hizada ortalar*/
+justify-content: space-between; /*elemanların arasındaki boşluğu otomatik verir*/
+padding: 0 40px;
+}
+.logo_marka
+{
+    font-family: 'Fredoka', sans-serif;  /*font tipi */
+    font-size: 60px;
+    font-weight: 600;
+    color: chartreuse;
+    letter-spacing: -1.5px;  /* Harf sıkıştırma */
+}
+
+.search-box
+{
+background-color:chartreuse;
+height: 40px;
+display: flex;  /* bu içine konulan etiketleri alt alta değil yan yana koymayı sağlar*/
+align-items: center;
+padding: 5px;
+border-radius: 40px;
+}
+
+.tbox-search
+{
+float: left;
+background: none;
+outline: none; /*normalde kutunun üstüne imleç getirildiğinde kutunun etrafı mavi çerçeve ile kaplanır bunu engeller*/
+color:aliceblue;
+font-size: 16px;
+}
+
+.btn-search
+{
+display: flex;
+justify-content: center;
+align-items: center;
+color: aliceblue;
+font-size: 16px;
+float: right;
+}
+
+.btn-filter
+{
+    flex-direction: column;/*alt alta sıralar*/
+    background-color:white;
+    border: none ; /*kenarlıkalrı kaldırır*/
+    cursor: pointer;
+
+
+}
+.aside
+{
+  width: 180px; 
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.aside-content
+{
+    overflow-y: auto;   /* içerik belirlenen yükseklik sınırını aştığında sığmayan kısım kaydırma çubuğu ile dikeyde hareket edecek*/
+    height: 200px;
+    background-color: bisque;
+}
+
+.main {
+ 
+    background-color: aquamarine;
+}
+.container
+{
+    display: flex; /* aside ve main divlerini yan yana hizalamak için kullandım*/
+}
+
+.offer-box img /* burada resim özellikleri ayarlandı*/
+{
+width: 300px;
+height: 200px;
+border-radius: 30px;/*resim kenarları yumuşatıldı*/
+}
+
+.offer-box /*resimlerin olduğu alanın özellikleri ayarlandı*/
+{
+    gap: 20px; /* resimlerin arasında olan boşluk ayarlandı*/
+   width: 1500px;/* resimlerin bulunduğu alanın genişliği verildi*/
+   display: flex; 
+       overflow-x: auto;/*yatay düzlemde belirlenen alan aşılırsa yatay olarak kayacak*/
+ margin-top: 80px;/* resimlerin bulunduğu alana yukarıdan boşluk verildi*/
+scroll-behavior: smooth; /*kaydırma sırasında yumuşatma sağlar*/
+}
+
+.offer-box::-webkit-scrollbar /* buranın amacı offer-box içinde verdiğimiz kaydırma 
+özelliğinde tarayıcının vermiş olduğu kaydırma çubuğunu kaldırmaktır bu çubuk tarayıcı üzerinden
+geldiği için "::" kullanıldı*/
+{
+    display: none;
+}
+
+.main-offer
+{
+    display: flex; /*butonlar ile resimleri yan yana dizer*/
+    align-items: center; /* tüm hepsini hizalar*/
+}
+
+
+.scroll-btn
+{
+    background-color:darkred;
+     border-radius: 50%;
+     border: none;
+     width: 30px;
+     height: 30px;
+     cursor: pointer;
+}
+
+
+
